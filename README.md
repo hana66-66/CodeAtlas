@@ -4,11 +4,13 @@
 
 ## 下载与启动
 
-在 [GitHub Releases](https://github.com/hana66-66/CodeAtlas/releases) 的 **Assets** 中查找离线 AI 版。若已收到轻量版压缩包，可直接按下方步骤启动。
+离线 AI 版需要系统已安装 [Microsoft Visual C++ v14 x64 运行库](https://aka.ms/vs/17/release/vc_redist.x64.exe)、WebView2 Runtime 和 .NET Framework 4.8。断网使用前请先准备好这些组件。
+
+在 [GitHub Releases](https://github.com/hana66-66/CodeAtlas/releases/tag/binary-20261214-9f6a8ff5) 的 **Assets** 中查找离线 AI 版。若已收到轻量版压缩包，可直接按下方步骤启动。
 
 | 版本 | 压缩包 | AI 使用方式 |
 | --- | --- | --- |
-| 离线 AI 版 | `CodeAtlas-OfflineAI-Windows-x64.zip` | 内置 Qwen3 0.6B，也可切换到自定义接口 |
+| 离线 AI 版 | `CodeAtlas-OfflineAI-Windows-x64-LLVM.zip` | 内置 Qwen3 0.6B，也可切换到自定义接口 |
 | 轻量版 | `CodeAtlas-Lite-Windows-x64.zip` | 静态分析可离线使用，AI 需要自备兼容 Chat Completions 的服务 |
 
 右键点击 ZIP，选择 **全部解压**。打开解压出的 `CodeAtlas` 或 `CodeAtlas-Lite` 文件夹，保留 `_internal` 和离线版的 `offline` 目录，双击 `CodeAtlas.exe`。首次使用可直接浏览 SensorHub 示例，或点击右上角的 **导入工程** 打开自己的代码。
